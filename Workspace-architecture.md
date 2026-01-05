@@ -6,8 +6,6 @@ The recommended workspace structure ensures clear separation of responsibilities
 |-----------------------------|----------------------------------------------|----------------------------------|
 | Data              | Manage and store data                        | Data Landing Zone, Bronze, Silver|
 | Code              | Develop and manage code artifacts            | Data Pipelines, Notebooks, Spark Environment, Variable Library |
-| Gold              | Manage and store data                        | Gold and Semantic Model          |
-| Reporting         | Create reports for end users                 | Reports                           |
 | Orchestration & logging     | Orchestrate and monitor data operations      | Fabric SQL Database, Auditing, Logging       |
 
 > [!NOTE]
