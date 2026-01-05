@@ -1,26 +1,31 @@
 ## Architecture:
 
-[Workspace architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Workspace-architecture)
+* [Workspace architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Workspace-architecture)
 
-[Medallion architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Medallion-architecture)
+* [Medallion architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Medallion-architecture)
 
-[Data Pipelines and Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Pipelines-and-Notebooks)
+* [Data Pipelines and Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Pipelines-and-Notebooks)
 
-[Logging and auditing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Logging-and-auditing)
+* [Logging and auditing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Logging-and-auditing)
 
-Data Model:
+* [Data Sources](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Supported-data-sources)
 
-[Data Model](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Model)
+## Data Model:
+
+* [Data Model](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Model)
 
 ## Business Domains:
-[Business Domains](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Business-Domains)
+
+* [Business Domains](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Business-Domains)
 
 
 ## Taskflow Orchestration:
-[Taskflow](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Taskflow)
+
+* [Taskflow](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Taskflow)
 
 ## Variable Library:
-[Variable Library](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library)
+
+* [Variable Library](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library)
 
 
 
