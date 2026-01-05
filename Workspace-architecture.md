@@ -1,5 +1,5 @@
 ### Workspace architecture
-Metadata-driven orchestration using [ELT Framework](https://github.com/bennyaustin/elt-framework) <sup>[2](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration)</sup> 
+
 The recommended workspace structure ensures clear separation of responsibilities and access control.
 
 | Workspace Type              | Purpose                                      | Examples                        |
