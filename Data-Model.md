@@ -2,7 +2,7 @@ FMD Data Model reference
 
 This article describes the metadata tables and schema used by the Fabric Metadata-Driven Framework (FMD). The data model enables dynamic orchestration, lineage, and governance across your data platform.
 
-![FMD Metadata Overview](/Images/FMD_METADATA_OVERVIEW.png)
+![FMD Metadata Overview](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_METADATA_OVERVIEW.png)
 
 ## Integration schema
 
@@ -120,7 +120,7 @@ Stores metadata for landing zone entities.
 | IsActive              | bit             | NOT NULL, DEFAULT ((1))        | Indicates if the entity is active           |
 
 
-![LandingzoneEntity](/Images/FMD_LandingzoneEntity.png)
+![LandingzoneEntity](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_LandingzoneEntity.png)
 
 ### BronzeLayerEntity
 
@@ -138,7 +138,7 @@ Stores metadata for bronze layer entities.
 | CleansingRules        | nvarchar(max)   | NULL                           | Cleansing rules to be applied               |
 | IsActive              | bit             | NOT NULL, DEFAULT ((1))        | Indicates if the entity is active           |
 
-![BronzeLayerEntity](/Images/FMD_BronzeLayerEntity.png)
+![BronzeLayerEntity](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_BronzeLayerEntity.png)
 
 ### SilverLayerEntity
 
@@ -155,5 +155,5 @@ Stores metadata for silver layer entities.
 | CleansingRules        | nvarchar(max)   | NULL                           | Cleansing rules to be applied               |
 | IsActive              | bit             | NOT NULL, DEFAULT ((1))        | Indicates if the entity is active           |
 
-![SilverLayerEntity](/Images/FMD_SilverLayerEntity.png)
+![SilverLayerEntity](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_SilverLayerEntity.png)
 
