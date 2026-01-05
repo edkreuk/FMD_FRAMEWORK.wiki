@@ -2,7 +2,8 @@
 # Pipeline logging
 
 The Fabric Metadata-Driven Framework (FMD) provides built-in logging for pipeline execution. Each pipeline logs a record when it starts, ends, or fails. Logging data is stored in the `audit.PipelineExecution` table.
-![FMD_Logging](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images//Images/FMD_Logging.png)
+
+![FMD_Logging](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_Logging.png)
 
 # CopyActivty logging
 
