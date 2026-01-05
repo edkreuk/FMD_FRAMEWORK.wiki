@@ -11,4 +11,4 @@ The recommended workspace structure ensures clear separation of responsibilities
 > [!NOTE]
 > For organizations with a Gold Layer, create a separate workspace for reports to restrict access appropriately.
 
-![FMD Workspace Overview](./Images/FMD_WORKSPACE_OVERVIEW.png)
+![FMD Workspace Overview](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_WORKSPACE_OVERVIEW.png)
