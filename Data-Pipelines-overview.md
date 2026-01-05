@@ -3,11 +3,11 @@
 
 The Fabric Metadata-Driven Framework (FMD) provides a robust data pipeline architecture for orchestrating data movement and transformation across multiple layers, including Landingzone, Bronze, and Silver. This article describes the core pipelines, their roles, and configuration guidance.
 
-## Architecture overview
+## Data Pipelines overview
 
 The FMD Data Pipelines framework automates data ingestion, transformation, and movement between layers. The following diagram illustrates the end-to-end process flow:
 
-![FMD Process Overview](/Images/FMD_PROCESS_OVERVIEW.png)
+![FMD Process Overview](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main//Images/FMD_PROCESS_OVERVIEW.png)
 
 ## Key pipelines
 
@@ -61,7 +61,7 @@ Manages the execution of `NB_FMD_LOAD_BRONZE_SILVER` through `NB_FMD_PROCESSING_
 
 Each pipeline logs a record at the start, end, and upon failure. All copy and lookup activities are parameterized using the `connectionGuid` parameter, which references your connection as defined in the `integration.connections` table.
 
-> **Note:**  
+> [!NOTE]
 > Verify the appropriate `connectionType` and `datasourceType` for your specific connection. For example, the connection type may be `Sql`, with datasource types such as `ASQL_01` and `ASQL_02`. This configuration supports efficient handling of high data volumes by splitting them based on the datasource.
 
 The FMD Framework is designed for extensibility, allowing you to accommodate new requirements or data sources as needed.
