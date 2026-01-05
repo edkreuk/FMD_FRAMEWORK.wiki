@@ -11,7 +11,7 @@ The FMD Data Pipelines framework automates data ingestion, transformation, and m
 
 ## Key pipelines
 
-### PL_FMD_LOAD_ALL
+### LOAD_ALL
 
 Coordinates the execution of the Landingzone, Bronze, and Silver pipelines. Use this pipeline to initiate a complete data load across all layers.
 
@@ -21,37 +21,37 @@ Coordinates the execution of the Landingzone, Bronze, and Silver pipelines. Use 
 
 ![PL_FMD_LOAD_ALL](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main//Images/PL_FMD_LOAD_ALL.png)
 
-### PL_FMD_LOAD_LANDINGZONE
+### LOAD_LANDINGZONE
 
 Determines which command pipeline to execute based on the supported connection types for the data Landingzone. Enables flexible integration with various data sources.
 
 ![PL_FMD_LOAD_LANDINGZONE](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main//Images/PL_FMD_LOAD_LANDINGZONE.png)
 
-### PL_FMD_LDZ_COMMAND_ASQL
+### LDZ_COMMAND_ASQL
 
 Executes copy pipelines for data ingestion from Azure SQL sources. Enhances monitoring and introduces flexibility for future extensibility.
 
 ![PL_FMD_LDZ_COMMAND_ASQL](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main//Images/PL_FMD_LDZ_COMMAND_ASQL.png)
 
-### PL_FMD_LDZ_COPY_FROM_ASQL_01
+### LDZ_COPY_FROM_ASQL_01
 
 Manages the copy activity for data ingestion. Determines which objects require processing, checks the last load value in the source, and performs either a full or incremental data copy. After the copy activity completes, the framework updates the last load value and records the filename. This ensures successful execution and enables further processing in the Bronze layer.
 
 ![Pipeline Overview PL_FMD_LDZ_COPY_FROM_ASQL_01](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main//Images/PL_FMD_LDZ_COPY_FROM_ASQL_01.png)
 
-### PL_FMD_LDZ_COPY_FROM_ADF
+### LDZ_COPY_FROM_ADF
 
 Manages the copy activity for data ingestion from Azure Data Factory pipelines. Ensure you build ADF pipelines that write data back to OneLake. All parameters in this pipeline are passed to the ADF pipelines. After the copy activity completes, the framework updates the last load value and records the filename, enabling further processing in the Bronze layer.
 
 ![Pipeline Overview PL_FMD_LDZ_COPY_FROM_ADF](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main//Images/PL_FMD_LDZ_COPY_FROM_ADF.png)
 
-### PL_FMD_LOAD_BRONZE
+### LOAD_BRONZE
 
 Manages the execution of `NB_FMD_LOAD_LANDING_BRONZE` through `NB_FMD_PROCESSING_PARALLEL_MAIN`. This notebook receives all entities to be processed, handles parallel processing, and manages retries. The default timeout is set to 7200 seconds, with 2 retries.
 
 ![Pipeline Overview PL_FMD_LOAD_BRONZE ](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main//Images/PL_FMD_LOAD_BRONZE.png)
 
-### PL_FMD_LOAD_SILVER
+### LOAD_SILVER
 
 Manages the execution of `NB_FMD_LOAD_BRONZE_SILVER` through `NB_FMD_PROCESSING_PARALLEL_MAIN`. The process is identical to `PL_FMD_LOAD_BRONZE` but loads different metadata for the Silver layer.
 
