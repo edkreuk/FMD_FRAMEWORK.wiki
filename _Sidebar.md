@@ -1,0 +1,1 @@
+[Business Domains](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Business-Domains)
