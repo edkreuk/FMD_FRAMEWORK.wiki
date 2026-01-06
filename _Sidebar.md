@@ -10,6 +10,10 @@
 
 * [Data Sources](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Supported-data-sources)
 
+## Data Integration:
+
+* [Data Integration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration)
+
 ## Data Model:
 
 * [Data Model](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Model)
