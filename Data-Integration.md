@@ -1,5 +1,5 @@
 
-# Data Integration examples for the FMD Framework
+# Data Integration 
 
 ## Custom Notebooks
 
@@ -7,7 +7,7 @@ The Fabric Metadata-Driven Framework (FMD) enables you to define custom data int
 
 The deployment process includes a template Notebook called **NB_FMD_CUSTOM_NOTEBOOK_TEMPLATE**. Use this template as a starting point to implement your custom data integration logic.
 
-## Configure the Notebook in Fabric Database
+### Configure the Notebook in Fabric Database
 
 Before you begin, ensure you've created a connection in the FMD Framework.
 
@@ -36,7 +36,7 @@ In the **integration.Datasource** table, add:
 > [!NOTE]
 > These settings are typically created during deployment.
 
-## Register the Notebook
+### ## Register the Notebook
 
 Add your custom Notebook to the FMD Framework by inserting a record into **integration.LandingzoneEntity**, or use the stored procedure below to automatically create related Bronze and Silver entity metadata:
 
@@ -74,17 +74,19 @@ GO
 
 More to come in future releases!
 
-# Configure and load bulk data into the FMD Framework
+# Data Processing
+
+## Configure and load bulk data into the FMD Framework
 
 This article describes how to configure and load demo data into the Fabric Metadata-Driven Framework (FMD) using the `PL_TOOLING_POST_ASQL_TO_FMD` pipeline.
 
-## Overview
+### Overview
 
 The `PL_TOOLING_POST_ASQL_TO_FMD` pipeline assists in inserting metadata from one of your SQL connections into the metadata-driven database. Before running the pipeline, ensure that a SQL connection is created and registered in the framework.
 
 ![PL_TOOLING_POST_ASQL_TO_FMD](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/PL_TOOLING_POST_ASQL_TO_FMD.png)
 
-## Required parameters
+### Required parameters
 
 Set the following parameters when running the pipeline:
 
@@ -100,7 +102,23 @@ Set the following parameters when running the pipeline:
 > [!TIP]
 > Ensure all parameter values match your environment and connection details.
 
-## Next steps
+## Load Demo data csv file
+
+When load_demo_data = True, you have to upload a csv file (which is available in this repo). With this you can easily test if every pipeline and the full process is working
+
+1. **Upload** `customer.csv` from demodata folder in this repo to the file section of `LH_DATA_LANDINGZONE` in the development environment.
+2. **Create table:** Generate a table named `in_customer` from the uploaded file. If you use schema-enabled lakehouse, use `dbo.in_customer`.
+3. **Run process:** Execute the process to validate deployment, by start the `PL_LOAD_ALL` pipeline in the `FMD_FRAMEWORK_CODE (D)` workspace.
+Example of loading the file and creating the table:
+
+![Load File to table](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_load_file_to_table.png)
+
+Example of loading the file and creating the table with Lakehouse schema enabled:
+
+![Load File to table](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_load_file_to_table_schema.png)
+
+
+# Next steps
 
 - After configuring the parameters, run the `PL_TOOLING_POST_ASQL_TO_FMD` pipeline to load bulk data and metadata into the FMD Framework.
 - For more information on configuring connections and workspaces, see [FMD Framework Deployment Guide](./FMD_FRAMEWORK_DEPLOYMENT.md).
