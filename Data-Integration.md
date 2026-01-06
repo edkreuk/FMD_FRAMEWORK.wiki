@@ -36,7 +36,7 @@ In the **integration.Datasource** table, add:
 > [!NOTE]
 > These settings are typically created during deployment.
 
-### ## Register the Notebook
+### Register the Notebook
 
 Add your custom Notebook to the FMD Framework by inserting a record into **integration.LandingzoneEntity**, or use the stored procedure below to automatically create related Bronze and Silver entity metadata:
 
@@ -76,7 +76,7 @@ More to come in future releases!
 
 # Data Processing
 
-## Configure and load bulk data into the FMD Framework
+## Configure and load bulk data
 
 This article describes how to configure and load demo data into the Fabric Metadata-Driven Framework (FMD) using the `PL_TOOLING_POST_ASQL_TO_FMD` pipeline.
 
