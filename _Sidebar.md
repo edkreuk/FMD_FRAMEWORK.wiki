@@ -17,6 +17,10 @@
 ## Data Cleansing:
 
 * [Data Cleansing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing)
+> * [Normalize Text](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-normalize_text)
+> * [Column Split](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split)
+
+
 
 ## Data Model:
 
