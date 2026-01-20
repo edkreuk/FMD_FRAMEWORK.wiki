@@ -1,3 +1,5 @@
+# Work in Progress
+
 _Part of the Fabric Metadata‑Driven (FMD) Framework_
 
 Data Cleansing in the FMD Framework ensures that all ingested and transformed data follows consistent, high‑quality standards before it proceeds through the Medallion architecture (Landing → Bronze → Silver → Gold).
