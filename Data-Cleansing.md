@@ -21,8 +21,8 @@ Cleansing rules are defined in configuration tables inside the Fabric SQL Databa
 ## Available Cleansing Functions
 The FMD Framework supports a rich library of cleansing functions. Below is a non‑exhaustive list of common functions that can be configured in metadata.
 
-### Built‑in Helper: normalize_text
 
+## * [Built‑in Helper: normalize_text](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-normalize_text)
 ```python
 def normalize_text(df: DataFrame, columns, args):
     """
