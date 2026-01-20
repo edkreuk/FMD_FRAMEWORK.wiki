@@ -25,7 +25,7 @@ The FMD Framework supports a rich library of cleansing functions. Below is a non
 
 
 ## * [Built‑in Helper: normalize_text](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-normalize_text)
-## * [Built‑in Helper: Column Split](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split)
+## * [Built‑in Helper: Column Split Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split-Utility)
 
 ## Notes & Best Practices
 
