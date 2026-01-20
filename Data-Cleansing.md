@@ -29,13 +29,17 @@ The FMD Framework supports a rich library of cleansing functions. Below is a non
 ##  [Null Filling Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Null%E2%80%91Filling-Utility)
 ##  [Datetime Parsing Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Datetime-Parsing-Utility)
 
+***
 
+## Adding Cleansing Rules Through Metadata (Stored Procedure)
 
 To ensure that cleansing definitions stay consistent across environments, rules are inserted via stored procedures, not direct SQL INSERT statements.
 The FMD Framework provides:
 
 sp_UpsertBronzeCleansingRule
 sp_UpsertSilverCleansingRule
+
+### Example: Adding a Cleansing Rule for a Silver Entity
 ```sql
 
 DECLARE @RC int
@@ -60,6 +64,8 @@ EXECUTE @RC = [integration].[sp_UpsertSilverCleansingRule]
 
 ```
 
+***
+
 ## Notes & Best Practices
 
 Idempotent: Reapplying with the same args doesn’t change results further.
@@ -81,6 +87,8 @@ Cleansing configurations are typically stored in:
 
 [integration].BronzeLayerEntity — normalization, PK rules, cleansing logic
 [integration].SilverLayerEntity — downstream validation & structural consistency
+
+***
 
 # Custom Data cleansing examples 
 
