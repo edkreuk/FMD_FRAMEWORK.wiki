@@ -65,17 +65,17 @@ EXECUTE @RC = [integration].[sp_UpsertSilverCleansingRule]
 ```
 
 ***
-Best Practices
-✔ Always use the stored procedures
-This ensures metadata dependencies (logging, validation, ordering) are maintained correctly.
-✔ Keep rules minimal and modular
-One rule = one transformation.
-Don’t overload a single rule with multiple changes.
-✔ Order matters
-If you normalize text before splitting, the split is cleaner.
-If you fill nulls before parsing dates, you may block valid parsing.
-✔ Validate rule behavior in Bronze before enabling in Silver
-This reduces downstream reprocessing.
+### Best Practices
+* Always use the stored procedures
+  * This ensures metadata dependencies (logging, validation, ordering) are maintained correctly.
+* Keep rules minimal and modular
+  * One rule = one transformation.
+  * Don’t overload a single rule with multiple changes.
+* Order matters
+  * If you normalize text before splitting, the split is cleaner.
+  * If you fill nulls before parsing dates, you may block valid parsing.
+* Validate rule behavior in Bronze before enabling in Silver
+  * This reduces downstream reprocessing.
 
 ## Notes
 
