@@ -24,7 +24,7 @@ Cleansing rules are defined in configuration tables inside the Fabric SQL Databa
 The FMD Framework supports a rich library of cleansing functions. Below is a non‑exhaustive list of common functions that can be configured in metadata.
 
 ### Built‑in Helpers
-## * [Normalize text Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-normalize_text-Utility)
+## * [Normalize text Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Normalize-Text-Utility)
 ## * [Column Split Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split-Utility)
 ## * [Null Filling Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Null%E2%80%91Filling-Utility)
 ## * [Datetime Parsing Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Datetime-Parsing-Utility)
