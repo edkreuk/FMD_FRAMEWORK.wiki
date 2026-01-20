@@ -1,4 +1,4 @@
-## Built‑in Helper: normalize_text
+## Built‑in Helper: Column Split
 
 ```python
 
