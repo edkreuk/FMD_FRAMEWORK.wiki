@@ -1,4 +1,4 @@
-## Built‑in Helper: Column Split
+## Built‑in Helper: Column Split Utility
 
 ```python
 
