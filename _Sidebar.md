@@ -17,7 +17,7 @@
 ## Data Cleansing:
 
 * [Data Cleansing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing)
-> * [Normalize Text](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-normalize_text)
+> * [Normalize Text Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Normalize-Text-Utility)
 > * [Column Split Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split-Utility)
 > * [Null Filling Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Null%E2%80%91Filling-Utility)
 > * [Datetime Parsing Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Datetime-Parsing-Utility)
