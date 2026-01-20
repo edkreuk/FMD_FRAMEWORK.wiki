@@ -24,11 +24,41 @@ Cleansing rules are defined in configuration tables inside the Fabric SQL Databa
 The FMD Framework supports a rich library of cleansing functions. Below is a non‑exhaustive list of common functions that can be configured in metadata.
 
 ### Built‑in Helpers
-## * [Normalize text Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Normalize-Text-Utility)
-## * [Column Split Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split-Utility)
-## * [Null Filling Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Null%E2%80%91Filling-Utility)
-## * [Datetime Parsing Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Datetime-Parsing-Utility)
+##  [Normalize text Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Normalize-Text-Utility)
+##  [Column Split Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split-Utility)
+##  [Null Filling Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Null%E2%80%91Filling-Utility)
+##  [Datetime Parsing Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Datetime-Parsing-Utility)
 
+
+
+To ensure that cleansing definitions stay consistent across environments, rules are inserted via stored procedures, not direct SQL INSERT statements.
+The FMD Framework provides:
+
+sp_UpsertBronzeCleansingRule
+sp_UpsertSilverCleansingRule
+```sql
+
+DECLARE @RC int
+DECLARE @SilverLayerEntityId int
+DECLARE @CleansingRules nvarchar(max)
+
+-- Example: Set the EntityId for the Silver table
+SET @SilverLayerEntityId = 24;
+
+-- Add one or more rules in JSON array form
+SET @CleansingRules = N'[
+  {
+    "function": "normalize_text",
+    "columns": "CustomerName",
+    "parameters": { "case": "upper" }
+  }
+]';
+
+EXECUTE @RC = [integration].[sp_UpsertSilverCleansingRule] 
+       @SilverLayerEntityId,
+       @CleansingRules;
+
+```
 
 ## Notes & Best Practices
 
