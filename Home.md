@@ -1,5 +1,3 @@
-Welcome to the FMD_FRAMEWORK wiki!
-
 ## Architecture:
 
 * [Workspace architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Workspace-architecture)
@@ -15,6 +13,15 @@ Welcome to the FMD_FRAMEWORK wiki!
 ## Data Integration:
 
 * [Data Integration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration)
+
+## Data Cleansing:
+
+* [Data Cleansing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing)
+> * [Normalize Text Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Normalize-Text-Utility)
+> * [Column Split Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split-Utility)
+> * [Null Filling Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Null%E2%80%91Filling-Utility)
+> * [Datetime Parsing Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Datetime-Parsing-Utility)
+
 
 ## Data Model:
 
