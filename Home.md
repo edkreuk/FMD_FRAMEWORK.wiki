@@ -20,6 +20,12 @@
 > * [Load Bulk Data](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing#configure-and-load-bulk-data)
 > * [Load demo csv file](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing#load-demo-data-csv-file)
 
+## Data Observability:
+* [Data Observability](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability)
+> * [DataPipeline logging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#pipeline-logging)
+> * [CopyActivitylogging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#copyactivty-logging)
+> * [Notebook logging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#notebook-logging)
+
 ## Data Cleansing:
 
 * [Data Cleansing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing)
