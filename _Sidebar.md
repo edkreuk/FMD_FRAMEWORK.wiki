@@ -17,6 +17,9 @@
 ## Data Processing:
 * [Data Processing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing)
 
+## Data Observability:
+* [Data Observability](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability)
+
 ## Data Cleansing:
 
 * [Data Cleansing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing)
