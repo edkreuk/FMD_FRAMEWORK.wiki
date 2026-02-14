@@ -14,6 +14,9 @@
 
 * [Data Integration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration)
 
+## Data Processing:
+* [Data Processing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing)
+
 ## Data Cleansing:
 
 * [Data Cleansing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing)
