@@ -1,7 +1,3 @@
-
-
-# Data Processing
-
 ## Configure and load bulk data
 
 This article describes how to configure and load demo data into the Fabric Metadata-Driven Framework (FMD) using the `PL_TOOLING_POST_ASQL_TO_FMD` pipeline.
