@@ -19,6 +19,9 @@
 
 ## Data Observability:
 * [Data Observability](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability)
+> * [DataPipeline logging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#pipeline-logging)
+> * [CopyActivitylogging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#copyactivty-logging)
+> * [Notebook logging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#notebook-logging)
 
 ## Data Cleansing:
 
