@@ -1,6 +1,8 @@
 The Variable Library centralizes the management of variables used throughout the FMD Framework. It is integrated with the `PL_LOAD_ALL` process, allowing Variables(parameters) to be passed dynamically during execution.
 
+Variable Library default:
 
+This library is used for default Variables, Variables can be set in the NB_SETUP_FMD notebook. Keyvault settings are for future usage
 
 **Currently supported variables:**
 - `key_vault_name`
@@ -10,8 +12,12 @@ Additional variables will be supported in future releases.
 
 ![Variable Library](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_VARIABLE_LIBRARY.png)
 
-#### Parameters 
+Variable Library configuration:
 
-PL_LOAD_ALL pipeline
+Variables are set during the the deployment of the FMD Framework. The configuration settings van be changed in case you want to have different configuration databases. Needs to be applied manually
 
-Parameters are added for the ConnectionString and Database name for the SQL_FMD_FRAMEWORK. These parameters are necessary for the built-in logging. Parameters are updated according to your environment during execution of the Setup Notebook.
+**Currently supported variables:**
+- `key_vault_name`
+- `Lakehouse_schema_enabled`
+
+![Variable Library](https://github.com/edkreuk/FMD_FRAMEWORK/blob/main/Images/FMD_VARIABLE_LIBRARY_CONFIGURATION.png)
