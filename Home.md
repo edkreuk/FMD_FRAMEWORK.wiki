@@ -13,6 +13,12 @@
 ## Data Integration:
 
 * [Data Integration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration)
+> * [Load Custom Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration#custom-notebooks)
+
+## Data Processing:
+* [Data Integration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing)
+> * [Load Bulk Data](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing#configure-and-load-bulk-data)
+> * [Load demo csv file](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing#load-demo-data-csv-file)
 
 ## Data Cleansing:
 
