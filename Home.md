@@ -39,6 +39,8 @@
 ## [Taskflow Orchestration:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Taskflow)
 
 ## [Variable Librar:y](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library)
+> * [Variable Library default](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library/_edit#variable-library-default)
+> * [Variable Library Configuration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library/_edit#variable-library-configuration)
 
 
 
