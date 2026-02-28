@@ -10,7 +10,8 @@
 
 ## [Data Integration:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration):
 
-> * [Load Custom Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration#custom-notebooks)
+> * [Load data with Custom Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration#custom-notebooks)
+> * [Add new entity](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration#adding-a-new-entity)
 
 ## [Data Processing:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing)
 > * [Load Bulk Data](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing#configure-and-load-bulk-data)
