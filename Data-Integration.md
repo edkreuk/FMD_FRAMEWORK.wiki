@@ -1,6 +1,3 @@
-
-# Data Integration 
-
 ## Custom Notebooks
 
 The Fabric Metadata-Driven Framework (FMD) enables you to define custom data integration logic using Notebooks. Create Notebooks that perform transformations, aggregations, or data manipulations within your data pipelines.
