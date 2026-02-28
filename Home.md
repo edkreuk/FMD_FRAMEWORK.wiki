@@ -5,7 +5,7 @@
 * [Data Pipelines and Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Pipelines-and-Notebooks)
 
 ## Data Source:
-* [Data Sources](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Supported-data-sources)
+* [Data Source](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Supported-data-sources)
 
 ## [Data Integration:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration):
 > * [Load data with Custom Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration#custom-notebooks)
