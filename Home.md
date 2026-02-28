@@ -6,8 +6,6 @@
 
 * [Data Pipelines and Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Pipelines-and-Notebooks)
 
-* [Logging and auditing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Logging-and-auditing)
-
 * [Data Sources](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Supported-data-sources)
 
 ## [Data Integration:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration):
