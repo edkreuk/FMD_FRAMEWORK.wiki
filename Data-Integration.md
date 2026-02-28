@@ -37,6 +37,8 @@ In the **integration.Datasource** table, add:
 
 Add your custom Notebook to the FMD Framework by inserting a record into **integration.LandingzoneEntity**, or use the stored procedure below to automatically create related Bronze and Silver entity metadata:
 
+## Adding a new entity
+
 ```sql
 DECLARE @RC int
 DECLARE @DataSourceId int
