@@ -1,4 +1,4 @@
-## Architecture:
+## Data Platform Engineering:
 
 * [Workspace architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Workspace-architecture)
 
@@ -6,7 +6,7 @@
 
 * [Data Pipelines and Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Pipelines-and-Notebooks)
 
-* [Logging and auditing](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Logging-and-auditing)
+## Data Sources:
 
 * [Data Sources](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Supported-data-sources)
 
