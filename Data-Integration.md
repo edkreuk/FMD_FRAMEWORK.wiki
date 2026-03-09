@@ -112,7 +112,6 @@ EXECUTE @RC = [integration].[sp_UpsertLandingzoneBronzeSilver]
   ,''                                           --Name of the CustomNotebook                    
   ,'SalesOrderLine'                                        --PrimaryKeys
 GO
-GO
 
 ```
 
