@@ -1,8 +1,8 @@
 # Fabric Metadata‑Driven Framework (FMD)
 
-## Data Platform Engineering:
+> ## Data Platform Engineering:
 
-> * [Workspace architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Workspace-architecture)
+>> * [Workspace architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Workspace-architecture)
 > * [Medallion architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Medallion-architecture)
 > * [Data Pipelines and Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Pipelines-and-Notebooks)
 
