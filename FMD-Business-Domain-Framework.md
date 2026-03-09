@@ -1,4 +1,3 @@
-#  FMD Business Domain Framework
 
 A modular extension of the Fabric Metadata‑Driven Framework (FMD) designed to simplify, standardize, and automate deployment of Business Domains within Microsoft Fabric.
 The Business Domain Framework enables organizations to scale analytics through a governed, metadata‑driven approach where each business domain (e.g., Sales, HR, Finance, Operations) is deployed consistently using reusable patterns, automated provisioning, and ready‑to‑use template assets.
