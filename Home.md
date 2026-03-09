@@ -4,40 +4,39 @@
 > * [Medallion architecture](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Medallion-architecture)
 > * [Data Pipelines and Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Pipelines-and-Notebooks)
 
-## [Data Source](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Supported-data-sources):
+## Data Source:
 > * [Data Source](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Supported-data-sources)
 
-## [Data Integration:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration):
+## Data Integration:
 > * [Load data with Custom Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration#custom-notebooks)
 > * [Add new entity](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration#adding-a-new-entity)
 
-## [Data Processing:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing)
+## Variable Library:
+> * [Variable Library default](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library/_edit#variable-library-default)
+> * [Variable Library Configuration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library/_edit#variable-library-configuration)
+
+## Data Processing:
 > * [Load Bulk Data](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing#configure-and-load-bulk-data)
 > * [Load demo csv file](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Processing#load-demo-data-csv-file)
 
-## [Data Observability:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability)
+## Data Observability:
 > * [DataPipeline logging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#pipeline-logging)
 > * [CopyActivitylogging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#copyactivty-logging)
 > * [Notebook logging](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Observability#notebook-logging)
 
-## [Data Cleansing:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing)
+## Data Cleansing:
 > * [Normalize Text Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Normalize-Text-Utility)
 > * [Column Split Utility ](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Column-Split-Utility)
 > * [Null Filling Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Null%E2%80%91Filling-Utility)
 > * [Datetime Parsing Utility](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Cleansing:-Datetime-Parsing-Utility)
 
 
-## [Data Model:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Model)
+## Data Model:
 > * [Integration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Model#integration-schema)
-
-
-## [Business Domains:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Business-Domains)
 
 ## [Taskflow Orchestration:](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Taskflow)
 
-## [Variable Librar:y](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library)
-> * [Variable Library default](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library/_edit#variable-library-default)
-> * [Variable Library Configuration](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library/_edit#variable-library-configuration)
+# Business Domains:
 
 
 
