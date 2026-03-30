@@ -7,5 +7,6 @@ The FMD Framework supports integration with the following sources:
 - Onelake tables and files
 - Custom Notebooks
 - Oracle (only with On Premises Data Gateway)
+- Azure SQL Managed Instance
 
 More data sources will be supported in future releases. 
