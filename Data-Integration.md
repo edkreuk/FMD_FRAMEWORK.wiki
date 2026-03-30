@@ -76,7 +76,7 @@ EXECUTE @RC = [integration].[sp_UpsertLandingzoneBronzeSilver]
 GO
 
 ```
-Example of adding a xlxs file
+### Example of adding a xlxs file
 
 
 ```sql
