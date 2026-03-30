@@ -309,11 +309,10 @@ FMD Connection & Datasource Type Overview
 Source System | Connection.Type | Datasource.Type | Datasource Represents | Typical Usage | Notes
 -- | -- | -- | -- | -- | --
 SQL | ASQL_01 | Full load database or schema | Initial loads, small datasets | Truncate & load pattern
-  |   | ASQL_02 | Delta‑enabled database or schema | Incremental ingestion | Watermark / delta logic
+SQL | ASQL_02 | Full load database or schema | Initial loads, small datasets | Truncate & load pattern
 ASQLMI | ASQLMI_01 | Database on Managed Instance | PaaS SQL workloads | Similar behavior to SQL Server
 ORACLE | ORACLE_01 | Oracle schema or database | Enterprise Oracle estates | Requires On‑Prem Data Gateway
 ADLS | ADLS_01 | File‑based landing zone | Raw / landing ingestion | External to OneLake
-
 SFTP | SFTP_01 | Partner or external file feed | File drops & exchanges | Credentials handled outside FMD
 ADF | ADF_01 | ADF‑orchestrated ingestion flow | Hybrid / legacy orchestration | FMD controls metadata only
 ONELAKE | ONELAKE_TABLES_01| Lakehouse / Warehouse / files | Native Fabric ingestion | Uses workspace identity
