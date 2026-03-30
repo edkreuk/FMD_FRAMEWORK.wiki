@@ -305,5 +305,128 @@ EXEC [integration].[sp_UpsertDataSource]
    @Description,
    1
 ```
+<html>
+<body>
+<!--StartFragment--><html contenteditable="false"><head><style>
+a {
+    text-decoration: none;
+    color: #464feb;
+}
+tr th, tr td {
+    border: 1px solid #e6e6e6;
+}
+tr th {
+    background-color: #f5f5f5;
+}
+</style></head><tbody contenteditable="false"><tr><td style="vertical-align:top"><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><h2>FMD Connection &amp; Datasource Type Overview</h2>
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="___i31lg00 f10pi13n f14t3ns0 f1nbblvp fat0sn4 f1ov4xf1 fekwl8i f1lmfglv f1oz7aqm f1abmfm4 f1w619qj f16h0jq8">
+Source System | Connection.Type | Datasource.Type | Datasource Represents | Typical Usage | Notes
+-- | -- | -- | -- | -- | --
+SQL | ASQL_01 | Full load database or schema | Initial loads, small datasets | Truncate & load pattern
+  |   | ASQL_02 | Delta‑enabled database or schema | Incremental ingestion | Watermark / delta logic
+ASQLMI | ASQLMI_01 | Database on Managed Instance | PaaS SQL workloads | Similar behavior to SQL Server
+ORACLE | ORACLE_01 | Oracle schema or database | Enterprise Oracle estates | Requires On‑Prem Data Gateway
+ADLS | ADLS_01 | File‑based landing zone | Raw / landing ingestion | External to OneLake
+  |   | ADLS_02 | Structured file ingestion | Curated file datasets | Partitioned files
+SFTP | SFTP_01 | Partner or external file feed | File drops & exchanges | Credentials handled outside FMD
+ADF | ADF_01 | ADF‑orchestrated ingestion flow | Hybrid / legacy orchestration | FMD controls metadata only
+ONELAKE | ONELAKE_01 | Lakehouse / Warehouse / files | Native Fabric ingestion | Uses workspace identity
+
+
+</div></div></td></tr><tr></tr></tbody></html><!--EndFragment-->
+</body>
+</html>
 
