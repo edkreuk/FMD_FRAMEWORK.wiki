@@ -105,7 +105,8 @@ Cleansing configurations are typically stored in:
 
 This article provides sample metadata-driven JSON configurations for common data cleansing operations in the Fabric Metadata-Driven Framework (FMD). Use these examples to define cleansing steps in your data pipelines.
 
-Custom functions can be added in `NB_FMD_CUSTOM_DQ_CLEANSING`. Each function should use the following structure:
+Custom functions can be added in `NB_FMD_CUSTOM_DQ_CLEANSING`. This Notebook will be deployed after the first run PL_LOAD_ALL.
+Each function should use the following structure:
 
 > [!NOTE]
 > This notebook will be created after the first initial run and will not be overwritten if you run the deployment again
