@@ -1,5 +1,3 @@
-# Using OneLake Tables as a Source in FMD Framework
-
 The FMD Framework ships with built-in support for reading Delta tables from a OneLake / Lakehouse source and ingesting them through the standard Landing Zone → Bronze → Silver pipeline. This page walks you through the six steps required to configure and run this flow.
 
 ---
