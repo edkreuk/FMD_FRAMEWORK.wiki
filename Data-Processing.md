@@ -29,7 +29,7 @@ Set the following parameters when running the pipeline:
 When load_demo_data = True, you have to upload a csv file (which is available in this repo). With this you can easily test if every pipeline and the full process is working
 
 1. **Upload** `customer.csv` from demodata folder in this repo to the file section of `LH_DATA_LANDINGZONE` in the development environment.
-2. **Create table:** Generate a table named `in_customer` from the uploaded file. If you use schema-enabled lakehouse, use `dbo.in_customer`.
+2. **Create table:** Generate a table named `in_customer` from the uploaded file. If you use schema-enabled lakehouse, create schema in and use `in.customer`.
 3. **Run process:** Execute the process to validate deployment, by start the `PL_LOAD_ALL` pipeline in the `FMD_FRAMEWORK_CODE (D)` workspace.
 Example of loading the file and creating the table:
 
