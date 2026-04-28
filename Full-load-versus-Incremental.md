@@ -1,5 +1,3 @@
-# Full Load versus Incremental
-
 The Fabric Metadata‑Driven (FMD) Framework supports both full and incremental data loading. The loading behavior is centrally controlled via metadata in the Data Landingzone Layer and applied consistently across Bronze and Silver layers.
 
 ## Data Landingzone Layer
