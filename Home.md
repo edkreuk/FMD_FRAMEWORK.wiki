@@ -13,6 +13,9 @@
 >> * [Load data with Custom Notebooks](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Data-Integration#custom-notebooks)
 >> * [Add new entity](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Adding-a-new-entity)
 >> * [Add new Onelake table entity](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Using-OneLake-Tables-as-a-Source-in-FMD-Framework)
+>> * [Full load versus Incremental](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Full-load-versus-Incremental)
+
+
 
 > ## Variable Library:
 >> * [Variable Library default](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Variable-Library/_edit#variable-library-default)
