@@ -42,7 +42,7 @@
 
 # Business Domain Framework (FMD):
 >> * [Business Domains](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Business-Domains)
->> * [Create OneLake Shortcuts in Gold(]https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Create-OneLake-Shortcuts-in-Gold)
+>> * [Create OneLake Shortcuts in Gold](https://github.com/edkreuk/FMD_FRAMEWORK/wiki/Create-OneLake-Shortcuts-in-Gold)
 
 
 
