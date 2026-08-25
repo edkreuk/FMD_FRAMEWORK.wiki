@@ -4,7 +4,7 @@ The recommended workspace structure ensures clear separation of responsibilities
 
 | Workspace Type              | Purpose                                      | Examples                        |
 |-----------------------------|----------------------------------------------|----------------------------------|
-| Data              | Manage and store data                        | Gold lakehouser|
+| Data              | Manage and store data                        | Gold lakehouse|
 | Code              | Develop and manage code artifacts            | Data Pipelines, Notebooks, Spark Environment, Variable Library |
 | Semantic     | Semantic Models and Ontologies    | Semantic MOdels       |
 | Reporting| Reports     | Reports       |
